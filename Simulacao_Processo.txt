@@ -1,0 +1,4 @@
+IF PLC_PRG.bValvulaEntrada AND rNivel < 100.0 THEN
+	rNivel := rNivel + 0.5;
+ELSIF PLC_PRG.bValvulaSaida AND rNivel > 0.0 THEN rNivel := rNivel - 0.5;
+END_IF;
